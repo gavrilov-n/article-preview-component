@@ -3,31 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
+  <link rel="stylesheet" href="./styles/scss/main.scss">
   <title>Frontend Mentor | Article preview component</title>
 </head>
 <body>
   <article class="card">
     <img src="./images/drawers.jpg" alt="green drawers next to white wall with brown vase and white pictures on top" class="hero-img">
     <div class="content">
-      <h1 class="title">Shift the overall look and feel by adding these wonderful 
+      <div class="main-text-area">
+        <h1 class="text-preset-heading">Shift the overall look and feel by adding these wonderful 
           touches to furniture in your home
-      </h1>
-      <p class="text">
-        Ever been in a room and felt like something was missing? Perhaps 
-        it felt slightly bare and uninviting. I’ve got some simple tips 
-        to help you make any room feel complete.
-      </p>
-      <div class="profivle">
+        </h1>
+        <p class="text-preset-hero">
+          Ever been in a room and felt like something was missing? Perhaps 
+          it felt slightly bare and uninviting. I’ve got some simple tips 
+          to help you make any room feel complete.
+        </p>
+      </div>
+      <div class="profile">
         <div class="info">
-          <img src="./images/avatar-michelle.jpg" alt="avatar of michelle">
-          <div class="profile-text">
-            <h2 class="profile-name">Michelle Appleton</h2>
-            <p class="date">28 Jun 2020</p>
+          <div class="info-wrapper">
+            <img src="./images/avatar-michelle.jpg" alt="avatar of michelle" class="avatar-img">
+            <div class="profile-text">
+              <h2 class="text-preset-name">Michelle Appleton</h2>
+              <p class="text-preset-hero">28 Jun 2020</p>
+            </div>
           </div>
-          <img src="./images/icon-share.svg" alt="share icon">
+          <button type="button" class="btn-share"><img src="./images/icon-share.svg" alt="share icon" ></button>
         </div>
       </div>
     </div>

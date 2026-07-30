@@ -1,0 +1,23 @@
+@use './variables' as var;
+@use './mixin' as mixin;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    height: 100vh;
+    @include mixin.flex(column);
+    background-color: var.$grey-200;
+    font-family: 'Manrope', sans-serif;
+}
+
+.attribution {
+    margin-top: auto;
+}

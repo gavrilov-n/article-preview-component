@@ -1,0 +1,25 @@
+@use '../global/mixin' as mixin;
+@use '../global/variables' as var;
+
+@media (min-width: 768px) {
+    .card {
+        max-width: 730px;
+        max-height: 280px;
+        @include mixin.flex();
+        gap: 10px;
+    }
+
+    .hero-img {
+        height: 100%;
+        max-width: 280px;
+        border-radius: 10px 0px 0px 10px;
+    }
+
+    .text-preset-heading {
+        margin-top: 20px;
+    }
+
+    .content {
+    padding:  var.$spacing-400;
+}
+}

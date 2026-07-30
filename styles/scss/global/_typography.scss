@@ -1,0 +1,16 @@
+@use '../global/variables' as var;
+@use './basic';
+$text-preset: (
+    "heading": (font-size: 2rem, line-height: 130%, letter-spacing: 0.25px, font-weight: 700, color: var.$grey-900),
+    "hero": (font-size: 1.3rem, line-height: 140%, letter-spacing: 0.12%, font-weight: 500, color: var.$grey-500),
+    "name": (font-size: 1.3rem, line-height: 140%, letter-spacing: 0.12%, font-weight: 700, color: var.$grey-900),
+    "share": (font-size: 1.3rem, line-height: 140%, letter-spacing: 25%, font-weight: 500, color: var.$grey-500),
+);
+
+@each $key, $val in $text-preset {
+    .text-preset-#{$key} {
+        @each $property, $property-val in $val {
+            #{$property}: $property-val;
+        }
+    }
+}

@@ -1,0 +1,64 @@
+@use '../global/mixin' as mixin;
+@use '../global/variables' as var;
+
+.card {
+    max-width: 32.7rem;
+    max-height: 53.8rem;
+    margin-top: auto;
+    @include mixin.flex(column);
+    gap: var.$spacing-400;
+    background-color: var.$white;
+    border-radius: 1rem;
+    box-shadow: 0.1rem 0.1rem 2rem 0.7rem hsla(0, 0%, 0%, 0.1);
+}
+
+.content {
+    padding: 0rem var.$spacing-400;
+}
+
+.text-preset-heading{
+    margin-bottom: var.$spacing-300;
+}
+
+.main-text-area {
+    margin-bottom: var.$spacing-300;
+}
+
+.profile {
+    @include mixin.flex()
+}
+
+.info-wrapper {
+    @include mixin.flex();
+    gap: var.$spacing-300;
+}
+
+.info {
+    @include mixin.flex($justify: space-between);
+    width: 100%;
+    margin-bottom: var.$spacing-200;
+}
+
+.btn-share {
+    border: none;
+    width: 3.2rem;
+    height: 3.2rem;
+    background-color: var.$grey-200;
+    @include mixin.flex();
+    border-radius: 5rem;
+}
+
+/* Image styling */
+
+.hero-img {
+    width: 100%;
+    border-radius: 1rem 1rem 0rem 0rem;
+    object-fit: cover;
+    height: 20rem;
+}
+
+.avatar-img {
+    height: 4rem;
+    width: 4rem;
+    border-radius: 5rem;
+}

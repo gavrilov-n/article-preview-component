@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <script src="./js/main.js" defer></script>
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   <link rel="stylesheet" href="./styles/scss/main.scss">
   <title>Frontend Mentor | Article preview component</title>
@@ -33,7 +34,15 @@
               <p class="text-preset-hero">28 Jun 2020</p>
             </div>
           </div>
-          <button type="button" class="btn-share"><img src="./images/icon-share.svg" alt="share icon" ></button>
+          <div class="social">
+            <p class="text-preset-share">Share</p>
+            <div class="share-buttons">
+              <a href="https://www.facebook.com/"> <img src="./images/icon-facebook.svg" alt="Facebook" class="icon-social"/> </a>
+              <a href="https://www.twitter.com/"> <img src="./images/icon-twitter.svg" alt="Twitter" class="icon-social"/> </a>
+              <a href="https://www.pinterest.com/"> <img src="./images/icon-pinterest.svg" alt="Pinterest" class="icon-social" /> </a>
+            </div>
+          </div>
+          <button type="button" class="btn-share" id="share"><img src="./images/icon-share.svg" alt="share icon" ></button>
         </div>
       </div>
     </div>

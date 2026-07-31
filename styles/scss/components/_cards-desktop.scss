@@ -21,5 +21,41 @@
 
     .content {
     padding:  var.$spacing-400;
+    }
+
+    .info {
+    @include mixin.flex($justify: space-between);
+    width: 100%;
+    position: relative;
+    padding: var.$spacing-200 0rem;
+    min-height: calc(4rem + #{var.$spacing-200} + #{var.$spacing-200});
+    &.active {
+        background-color: transparent;
+        margin: 0;
+        width:100% ;
+        .info-wrapper {
+            display: flex;
+        }
+        .social {
+            position:absolute;
+            bottom: 100%;
+            padding: 15px var.$spacing-400;
+            border-radius: 8px;
+            background-color: var.$grey-900;
+            bottom: 90px;
+            right: -85px; 
+            display: flex;
+
+            &::after {
+                content: '';
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+                top: 80%;
+                border: 10px solid var.$grey-900;
+                transform: rotate(45deg);
+            }
+        }
+    }
 }
 }

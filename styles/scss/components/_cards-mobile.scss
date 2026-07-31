@@ -42,6 +42,7 @@
         background-color: var.$grey-500;
         margin: 0 -3.2rem;
         width:calc(100% + 2 * 3.2rem) ;
+        padding: var.$spacing-200;
         border-radius: 0rem 0rem 1rem 1rem;
         .info-wrapper {
             display: none;
